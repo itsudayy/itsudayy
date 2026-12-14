@@ -173,10 +173,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsudayy&bg_color=0B192C&color=00E5FF&line=38BDF8&point=F8FAFC&area=true&area_color=00E5FF&hide_border=false&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" width="95%" />
-</p>
-
-<p align="center">
   <img src="https://ghchart.rshah.org/00E5FF/itsudayy" alt="Uday's Contribution Heatmap" width="90%" />
 </p>
 
