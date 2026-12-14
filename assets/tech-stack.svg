@@ -1,0 +1,133 @@
+<svg width="1200" height="430" viewBox="0 0 1200 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -40; }
+    }
+    @keyframes pulseNode {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .flow { animation: dashFlow 2.5s linear infinite; }
+    .node-glow { animation: pulseNode 2.6s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="bgStack" x1="0" y1="0" x2="1200" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B18"/>
+      <stop offset="100%" stop-color="#0B192C"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E213A"/>
+      <stop offset="100%" stop-color="#081426"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="indigoBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="428" rx="18" fill="url(#bgStack)" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="600" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="1.2">ENGINEERING ARCHITECTURE &amp; SKILL MATRIX</text>
+  <line x1="410" y1="54" x2="790" y2="54" stroke="url(#cyanBar)" stroke-width="2" stroke-opacity="0.7"/>
+
+  <!-- Animated Connector Lines Between Pillars -->
+  <path d="M 300 218 H 900" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.8" stroke-dasharray="6 6" class="flow"/>
+  <path d="M 600 84 V 396" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.6" stroke-dasharray="5 6" class="flow"/>
+
+  <!-- Card 1: Full-Stack Development -->
+  <g transform="translate(34, 78)">
+    <rect width="546" height="154" rx="14" fill="url(#cardBg)" stroke="#00E5FF" stroke-opacity="0.35"/>
+    <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#cyanBar)"/>
+    <circle cx="24" cy="28" r="5" fill="#00E5FF" class="node-glow"/>
+    <text x="38" y="33" fill="#00E5FF" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.6">01 // FULL-STACK DEVELOPMENT</text>
+
+    <!-- Pills Row 1 -->
+    <g transform="translate(20, 52)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="102" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="51" y="20" text-anchor="middle" fill="#E0F2FE">TypeScript</text>
+      <rect x="112" y="0" width="84" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="154" y="20" text-anchor="middle" fill="#E0F2FE">Next.js</text>
+      <rect x="206" y="0" width="86" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="249" y="20" text-anchor="middle" fill="#E0F2FE">React 19</text>
+      <rect x="302" y="0" width="86" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="345" y="20" text-anchor="middle" fill="#E0F2FE">Node.js</text>
+      <rect x="398" y="0" width="108" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="452" y="20" text-anchor="middle" fill="#E0F2FE">Express.js</text>
+    </g>
+    <!-- Pills Row 2 -->
+    <g transform="translate(20, 96)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="84" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="42" y="20" text-anchor="middle" fill="#E0F2FE">NestJS</text>
+      <rect x="94" y="0" width="118" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="153" y="20" text-anchor="middle" fill="#E0F2FE">Tailwind CSS</text>
+      <rect x="222" y="0" width="76" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="260" y="20" text-anchor="middle" fill="#E0F2FE">OOP</text>
+      <rect x="308" y="0" width="96" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="356" y="20" text-anchor="middle" fill="#E0F2FE">Auth &amp; JWT</text>
+      <rect x="414" y="0" width="92" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="460" y="20" text-anchor="middle" fill="#E0F2FE">RBAC</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Database Management -->
+  <g transform="translate(620, 78)">
+    <rect width="546" height="154" rx="14" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#indigoBar)"/>
+    <circle cx="24" cy="28" r="5" fill="#38BDF8" class="node-glow"/>
+    <text x="38" y="33" fill="#38BDF8" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.6">02 // DATABASE, AUTH &amp; PAYMENTS</text>
+
+    <g transform="translate(20, 52)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="112" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="56" y="20" text-anchor="middle" fill="#E0F2FE">PostgreSQL</text>
+      <rect x="122" y="0" width="98" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="171" y="20" text-anchor="middle" fill="#E0F2FE">MongoDB</text>
+      <rect x="230" y="0" width="116" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="288" y="20" text-anchor="middle" fill="#E0F2FE">Drizzle ORM</text>
+      <rect x="356" y="0" width="76" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="394" y="20" text-anchor="middle" fill="#E0F2FE">Redis</text>
+      <rect x="442" y="0" width="64" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="474" y="20" text-anchor="middle" fill="#E0F2FE">SQL</text>
+    </g>
+    <g transform="translate(20, 96)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="136" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="68" y="20" text-anchor="middle" fill="#E0F2FE">Vector Database</text>
+      <rect x="146" y="0" width="104" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="198" y="20" text-anchor="middle" fill="#E0F2FE">Mongoose</text>
+      <rect x="260" y="0" width="102" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="311" y="20" text-anchor="middle" fill="#E0F2FE">Firebase</text>
+      <rect x="372" y="0" width="134" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="439" y="20" text-anchor="middle" fill="#E0F2FE">Stripe Webhooks</text>
+    </g>
+  </g>
+
+  <!-- Card 3: AI Engineering -->
+  <g transform="translate(34, 250)">
+    <rect width="546" height="154" rx="14" fill="url(#cardBg)" stroke="#818CF8" stroke-opacity="0.4"/>
+    <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#indigoBar)"/>
+    <circle cx="24" cy="28" r="5" fill="#818CF8" class="node-glow"/>
+    <text x="38" y="33" fill="#A5B4FC" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.6">03 // AI ENGINEERING</text>
+
+    <g transform="translate(20, 52)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="76" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="38" y="20" text-anchor="middle" fill="#E0F2FE">LLMs</text>
+      <rect x="86" y="0" width="76" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="124" y="20" text-anchor="middle" fill="#E0F2FE">RAG</text>
+      <rect x="172" y="0" width="106" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="225" y="20" text-anchor="middle" fill="#E0F2FE">LangChain</text>
+      <rect x="288" y="0" width="110" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="343" y="20" text-anchor="middle" fill="#E0F2FE">Embeddings</text>
+      <rect x="408" y="0" width="98" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="457" y="20" text-anchor="middle" fill="#E0F2FE">Guardrails</text>
+    </g>
+    <g transform="translate(20, 96)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="174" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="87" y="20" text-anchor="middle" fill="#E0F2FE">Multi-Agent Systems</text>
+      <rect x="184" y="0" width="168" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="268" y="20" text-anchor="middle" fill="#E0F2FE">Prompt Engineering</text>
+      <rect x="362" y="0" width="144" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="434" y="20" text-anchor="middle" fill="#E0F2FE">Tool Calling</text>
+    </g>
+  </g>
+
+  <!-- Card 4: Production, DevOps & Fundamentals -->
+  <g transform="translate(620, 250)">
+    <rect width="546" height="154" rx="14" fill="url(#cardBg)" stroke="#00E5FF" stroke-opacity="0.35"/>
+    <rect x="0" y="0" width="546" height="4" rx="2" fill="url(#cyanBar)"/>
+    <circle cx="24" cy="28" r="5" fill="#00E5FF" class="node-glow"/>
+    <text x="38" y="33" fill="#00E5FF" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.6">04 // PRODUCTION, DEVOPS &amp; SYSTEM DESIGN</text>
+
+    <g transform="translate(20, 52)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="84" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="42" y="20" text-anchor="middle" fill="#E0F2FE">Docker</text>
+      <rect x="94" y="0" width="82" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="135" y="20" text-anchor="middle" fill="#E0F2FE">NGINX</text>
+      <rect x="186" y="0" width="70" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="221" y="20" text-anchor="middle" fill="#E0F2FE">AWS</text>
+      <rect x="266" y="0" width="136" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="334" y="20" text-anchor="middle" fill="#E0F2FE">GitHub Actions</text>
+      <rect x="412" y="0" width="94" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="459" y="20" text-anchor="middle" fill="#E0F2FE">CI/CD &amp; VPS</text>
+    </g>
+    <g transform="translate(20, 96)" font-family="'Segoe UI', monospace" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="144" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="72" y="20" text-anchor="middle" fill="#E0F2FE">Multi-Tenant SaaS</text>
+      <rect x="154" y="0" width="128" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="218" y="20" text-anchor="middle" fill="#E0F2FE">System Design</text>
+      <rect x="292" y="0" width="106" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="345" y="20" text-anchor="middle" fill="#E0F2FE">Clean Code</text>
+      <rect x="408" y="0" width="98" height="32" rx="8" fill="#071324" stroke="#1E3A5F"/><text x="457" y="20" text-anchor="middle" fill="#E0F2FE">Scalability</text>
+    </g>
+  </g>
+</svg>

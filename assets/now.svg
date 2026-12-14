@@ -1,0 +1,21 @@
+<svg width="1200" height="82" viewBox="0 0 1200 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes radar {
+      0% { r: 5; opacity: 1; }
+      100% { r: 16; opacity: 0; }
+    }
+    .ring { animation: radar 2.2s ease-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="nowBg" x1="0" y1="0" x2="1200" y2="82" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071324"/>
+      <stop offset="50%" stop-color="#0C2038"/>
+      <stop offset="100%" stop-color="#071324"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="80" rx="14" fill="url(#nowBg)" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.4"/>
+  <circle cx="40" cy="41" r="6" fill="#00E5FF"/>
+  <circle cx="40" cy="41" r="6" stroke="#00E5FF" stroke-width="1.5" class="ring"/>
+  <text x="66" y="34" fill="#00E5FF" font-family="'Segoe UI', monospace" font-size="12" font-weight="700" letter-spacing="1.2">CURRENTLY BUILDING &amp; LEVELING UP</text>
+  <text x="66" y="57" fill="#E2E8F0" font-family="'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="500">Mastering Next.js, NestJS, PostgreSQL + Drizzle ORM, RAG / Multi-Agent AI Systems &amp; Dockerized AWS Deployments</text>
+</svg>
